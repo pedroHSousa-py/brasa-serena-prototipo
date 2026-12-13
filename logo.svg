@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Brasa Serena">
+  <circle cx="100" cy="100" r="92" fill="#1f1a17" stroke="#e8772e" stroke-width="8"/>
+  <path d="M100 28c14 20 30 30 30 52a30 30 0 0 1-60 0c0-12 6-20 12-26 0 10 6 16 12 16-4-16 0-28 6-42z" fill="#e8772e"/>
+  <path d="M100 66c6 9 13 14 13 24a13 13 0 0 1-26 0c0-8 6-14 13-24z" fill="#f6c453"/>
+  <text x="100" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#fff4e6">Brasa</text>
+  <text x="100" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#f6c453">Serena</text>
+</svg>
