@@ -1,0 +1,20 @@
+.club { display: grid; gap: 1rem; max-width: 56rem; }
+.club header { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }
+.club header h1 { margin: 0; }
+.club h2 { display: flex; align-items: center; gap: .45rem; font-size: 1.15rem; }
+.club h2 svg, .club header svg { color: var(--accent-ink); }
+.club-card { padding: clamp(.9rem, 3vw, 1.4rem); background: var(--panel); border: 1px solid var(--line); border-radius: 12px; min-width: 0; }
+.club-card form, .club-card label { display: grid; gap: .45rem; }
+.club-card form { gap: .8rem; margin-block: .7rem; }
+.club-card label input:not([type="checkbox"]) { border: 1px solid var(--control-line); border-radius: 8px; color: var(--ink); background: var(--panel); padding: .6rem; min-width: 0; min-height: 44px; }
+.club-card .club-check { display: flex; align-items: start; gap: .5rem; }
+.club-card button { min-height: 44px; padding: .55rem .85rem; border: 1px solid var(--control-line); border-radius: 8px; background: var(--panel); color: var(--ink); }
+.club-card .club-primary { background: var(--orange); color: var(--on-accent); border-color: var(--orange); }
+.club-card button:disabled { opacity: .65; }
+.club-summary { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+.club-card ul { padding: 0; list-style: none; }
+.club-card li { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); padding-block: .6rem; }
+.club-card li p { margin: .2rem 0; }
+.club-card code { overflow-wrap: anywhere; }
+.club-notice { background: var(--accent-soft); border-radius: 8px; padding: .65rem; color: var(--accent-ink); }
+.club-rules { white-space: pre-wrap; overflow-wrap: anywhere; }
